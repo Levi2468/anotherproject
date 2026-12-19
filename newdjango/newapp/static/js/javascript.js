@@ -1,0 +1,1 @@
+document.getElementById('paragraph').innerHTML="this is js created";

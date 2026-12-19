@@ -1,0 +1,46 @@
+{% load static %}
+<html>
+    <head>
+        <link rel="stylesheet" href="{% static '/css/navigation.css' %}">
+    </head>
+    <body>
+
+
+        <h1>welcome to django</h1>
+        <form method="POST" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
+
+        {% include 'navigation.html' %}
+
+        {% for i in data %}
+        <li>{{ i.id }}</li>
+        <li>{{ i.name }}</li>
+        <li>{{ i.age }}</li>
+        <li>{{ i.email }}</li>
+        <li>{{ i.location }}</li>
+
+        <a href="{% url 'edit' i.id %}">
+        <button>Edit</button>
+        </a>
+
+        <a href="{% url 'delete' i.id %}">
+        <button>Delete</button>
+        </a>
+        {% endfor %}
+       
+    
+
+        {% comment %}
+        <p>This is a commnet</p>
+
+        {% endcomment %}
+
+        
+
+
+     
+        <script src="{% static '/js/javascript.js' %}" ></script>
+    </body>
+</html>

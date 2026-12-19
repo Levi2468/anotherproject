@@ -1,0 +1,23 @@
+<html>
+    <head></head>
+    <body>
+        <h1>forms</h1>
+        {% include 'navigation.html' %}
+       <h1>Student Registration</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            
+
+            {{ form.as_p }}
+           
+            
+
+            <button type="submit">Save</button>
+        </form>
+
+        
+ 
+
+    </body>
+</html>

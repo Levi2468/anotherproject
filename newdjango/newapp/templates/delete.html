@@ -1,0 +1,17 @@
+<html>
+
+<body>
+<h1>Delete data</h1>
+<p>Do you want to delete</p>
+<p>name : {{std.name}}<br>
+age: {{std.age}}<br>
+Email: {{std.email}}<br>
+location : {{std.location}}</p>
+
+<form method="post">
+{% csrf_token %}
+<input type="submit" value="Delete">
+</form>
+
+</body>
+</html>

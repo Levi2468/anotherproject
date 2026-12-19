@@ -1,0 +1,19 @@
+<html>
+
+<head>
+Form edit
+</head>
+<body>
+    <h1>Edit form Manual</h1>
+    <form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>
